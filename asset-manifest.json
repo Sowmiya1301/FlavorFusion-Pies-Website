@@ -1,0 +1,25 @@
+{
+  "files": {
+    "main.css": "/FlavorFusion-Pies-Website/static/css/main.3744ee99.css",
+    "main.js": "/FlavorFusion-Pies-Website/static/js/main.fb4f2503.js",
+    "static/js/787.f1243e4d.chunk.js": "/FlavorFusion-Pies-Website/static/js/787.f1243e4d.chunk.js",
+    "static/media/pizzaLeft.jpg": "/FlavorFusion-Pies-Website/static/media/pizzaLeft.24b07891fef1c8dae848.jpg",
+    "static/media/vegan.jpg": "/FlavorFusion-Pies-Website/static/media/vegan.52cbfe9e6f8d75e18f8b.jpg",
+    "static/media/pizza.jpeg": "/FlavorFusion-Pies-Website/static/media/pizza.21a1098fa87e28d80f37.jpeg",
+    "static/media/multiplePizzas.jpeg": "/FlavorFusion-Pies-Website/static/media/multiplePizzas.490709e2113d96ca24a1.jpeg",
+    "static/media/pizzaLogo.png": "/FlavorFusion-Pies-Website/static/media/pizzaLogo.fcdc67e6b331cba63735.png",
+    "static/media/expensive.jpg": "/FlavorFusion-Pies-Website/static/media/expensive.6449ceefce083d18dfef.jpg",
+    "static/media/pepperoni.jpg": "/FlavorFusion-Pies-Website/static/media/pepperoni.d173e5db8dacdf1324ed.jpg",
+    "static/media/pineapple.jpg": "/FlavorFusion-Pies-Website/static/media/pineapple.a01ab9be389f0e6bd6ec.jpg",
+    "static/media/margherita.jpg": "/FlavorFusion-Pies-Website/static/media/margherita.683bc9bb07f9ff0d82df.jpg",
+    "static/media/pedrotechspecial.jpg": "/FlavorFusion-Pies-Website/static/media/pedrotechspecial.425951cb0e484775fd4c.jpg",
+    "index.html": "/FlavorFusion-Pies-Website/index.html",
+    "main.3744ee99.css.map": "/FlavorFusion-Pies-Website/static/css/main.3744ee99.css.map",
+    "main.fb4f2503.js.map": "/FlavorFusion-Pies-Website/static/js/main.fb4f2503.js.map",
+    "787.f1243e4d.chunk.js.map": "/FlavorFusion-Pies-Website/static/js/787.f1243e4d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3744ee99.css",
+    "static/js/main.fb4f2503.js"
+  ]
+}
